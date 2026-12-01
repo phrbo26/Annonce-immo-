@@ -1,17 +1,17 @@
 Nestenn : 18 annonces, 0 nouvelles
-Orpi : 137 annonces, 4 nouvelles
+Orpi : 141 annonces, 11 nouvelles
 Swixim : 2 annonces, 0 nouvelles
-IAD : 67 annonces, 1 nouvelles
+IAD : 68 annonces, 1 nouvelles
 Capifrance la-garde-adhemar -> 404
 Capifrance saint-paul-trois-chateaux -> 404
 Capifrance chateauneuf-du-rhone -> 404
 Capifrance : site inaccessible au robot (Cloudflare)
-Propriétés Privées : 113 annonces lues sur le site
-Propriétés Privées : 31 annonces, 0 nouvelles
+Propriétés Privées : 112 annonces lues sur le site
+Propriétés Privées : 30 annonces, 0 nouvelles
 Century 21 : 18 annonces, 0 nouvelles
-Square Habitat : 19 annonces, 0 nouvelles
+Square Habitat : 16 annonces, 0 nouvelles
 ERA : 8 annonces, 0 nouvelles
-Le Site Immo : 140 annonces, 0 nouvelles
-ParuVendu : 125 annonces, 15 nouvelles
-Fiches : 130 terrains repris de la mémoire, 3 pages ouvertes, 2 terrains trouvés
-Marché : 468 annonces comparées au marché, 97 sans estimation possible
+Le Site Immo : 151 annonces, 21 nouvelles
+ParuVendu : 112 annonces, 6 nouvelles
+Fiches : 127 terrains repris de la mémoire, 16 pages ouvertes, 4 terrains trouvés
+Marché : 472 annonces comparées au marché, 92 sans estimation possible
