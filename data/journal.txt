@@ -1,19 +1,17 @@
 Nestenn : 19 annonces, 0 nouvelles
-Orpi : 86 annonces, 1 nouvelles
+Orpi : 87 annonces, 2 nouvelles
 Swixim : 3 annonces, 0 nouvelles
-IAD : 65 annonces, 5 nouvelles
+IAD : 64 annonces, 2 nouvelles
 Capifrance la-garde-adhemar -> 404
 Capifrance saint-paul-trois-chateaux -> 404
 Capifrance chateauneuf-du-rhone -> 404
 Capifrance : site inaccessible au robot (Cloudflare)
-Erreur https://www.proprietes-privees.com/achat/maison/drome HTTPSConnectionPool(host='www.proprietes-privees.com', port=443): Max retries exceeded with url: /achat/maison/drome (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.proprietes-privees.com', port=443) at 0x74b332954d10>, 'Connection to www.proprietes-privees.com timed out. (connect timeout=30)'))
-Erreur https://www.proprietes-privees.com/achat/maison/ardeche HTTPSConnectionPool(host='www.proprietes-privees.com', port=443): Max retries exceeded with url: /achat/maison/ardeche (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.proprietes-privees.com', port=443) at 0x74b332955c40>, 'Connection to www.proprietes-privees.com timed out. (connect timeout=30)'))
-Propriétés Privées : 0 annonces lues sur le site
-Propriétés Privées : aucune annonce lue, annonces précédentes conservées
+Propriétés Privées : 116 annonces lues sur le site
+Propriétés Privées : 31 annonces, 1 nouvelles
 Century 21 : 17 annonces, 0 nouvelles
-Square Habitat : 17 annonces, 1 nouvelles
-ERA : 9 annonces, 1 nouvelles
-Le Site Immo : 143 annonces, 3 nouvelles
-ParuVendu : 107 annonces, 1 nouvelles
-Fiches : 123 terrains repris de la mémoire, 11 pages ouvertes, 2 terrains trouvés
-Marché : 461 annonces comparées au marché, 35 sans estimation possible
+Square Habitat : 17 annonces, 0 nouvelles
+ERA : 9 annonces, 0 nouvelles
+Le Site Immo : 155 annonces, 13 nouvelles
+ParuVendu : 110 annonces, 8 nouvelles
+Fiches : 132 terrains repris de la mémoire, 75 pages ouvertes, 1 terrains trouvés
+Marché : 472 annonces comparées au marché, 40 sans estimation possible
