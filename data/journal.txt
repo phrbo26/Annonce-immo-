@@ -1,20 +1,20 @@
-Nestenn : 19 annonces, 0 nouvelles
+Nestenn : 19 annonces, 1 nouvelles
 Orpi : 84 annonces, 0 nouvelles
 Swixim : 3 annonces, 0 nouvelles
-IAD : 60 annonces, 1 nouvelles
+IAD : 59 annonces, 2 nouvelles
 Capifrance la-garde-adhemar -> 404
 Capifrance saint-paul-trois-chateaux -> 404
 Capifrance chateauneuf-du-rhone -> 404
 Capifrance : site inaccessible au robot (Cloudflare)
-Erreur https://www.proprietes-privees.com/achat/maison/drome HTTPSConnectionPool(host='www.proprietes-privees.com', port=443): Max retries exceeded with url: /achat/maison/drome (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.proprietes-privees.com', port=443) at 0x7f5045f766f0>, 'Connection to www.proprietes-privees.com timed out. (connect timeout=30)'))
-Erreur https://www.proprietes-privees.com/achat/maison/ardeche HTTPSConnectionPool(host='www.proprietes-privees.com', port=443): Max retries exceeded with url: /achat/maison/ardeche (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.proprietes-privees.com', port=443) at 0x7f5045dca180>, 'Connection to www.proprietes-privees.com timed out. (connect timeout=30)'))
+Erreur https://www.proprietes-privees.com/achat/maison/drome HTTPSConnectionPool(host='www.proprietes-privees.com', port=443): Max retries exceeded with url: /achat/maison/drome (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.proprietes-privees.com', port=443) at 0x7ff44bdd8e00>, 'Connection to www.proprietes-privees.com timed out. (connect timeout=30)'))
+Erreur https://www.proprietes-privees.com/achat/maison/ardeche HTTPSConnectionPool(host='www.proprietes-privees.com', port=443): Max retries exceeded with url: /achat/maison/ardeche (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.proprietes-privees.com', port=443) at 0x7ff44b656000>, 'Connection to www.proprietes-privees.com timed out. (connect timeout=30)'))
 Propriétés Privées : 0 annonces lues sur le site
 Propriétés Privées : aucune annonce lue, annonces précédentes conservées
 Century 21 : 15 annonces, 0 nouvelles
-Square Habitat : 17 annonces, 1 nouvelles
+Square Habitat : 17 annonces, 0 nouvelles
 ERA : 9 annonces, 0 nouvelles
-Le Site Immo : 150 annonces, 13 nouvelles
-ParuVendu : 108 annonces, 5 nouvelles
-Fiche pp-441705MZO HTTPSConnectionPool(host='www.proprietes-privees.com', port=443): Max retries exceeded with url: /annonces/441705MZO (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.proprietes-privees.com', port=443) at 0x7f86368256a0>, 'Connection to www.proprietes-privees.com timed out. (connect timeout=30)'))
-Fiches : 119 terrains repris de la mémoire, 66 pages ouvertes, 3 terrains trouvés
-Marché : 451 annonces comparées au marché, 44 sans estimation possible
+Le Site Immo : 150 annonces, 1 nouvelles
+ParuVendu : 118 annonces, 13 nouvelles
+Fiche pp-441705MZO HTTPSConnectionPool(host='www.proprietes-privees.com', port=443): Max retries exceeded with url: /annonces/441705MZO (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.proprietes-privees.com', port=443) at 0x7f9f303cc2f0>, 'Connection to www.proprietes-privees.com timed out. (connect timeout=30)'))
+Fiches : 121 terrains repris de la mémoire, 6 pages ouvertes, 2 terrains trouvés
+Marché : 461 annonces comparées au marché, 43 sans estimation possible
